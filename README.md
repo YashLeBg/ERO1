@@ -34,14 +34,14 @@ pip install osmnx networkx matplotlib
 ## Exécution
 
 ```bash
-python3 map.py
+py map.py
 ```
 
 Télécharge et prépare les graphes routiers des quatre secteurs depuis OpenStreetMap.
 À lancer une seule fois avant toute simulation.
 
 ```bash
-python3 demo.py
+py main.py
 ```
 
 Lance les 3 scénarios sur les 4 secteurs (Outremont, Verdun, Anjou,
@@ -54,7 +54,7 @@ Rivière-des-Prairies–Pointe-aux-Trembles) et affiche pour chacun :
 - le nombre optimal de véhicules pour terminer en moins de 8h et le coût associé
 
 ```bash
-python3 visu.py <secteur> <scenario> <nb_vehicules>
+py visu.py <secteur> <scenario> <nb_vehicules>
 ```
 
 Lance une animation du trajet des déneigeuses sur le secteur choisi.
