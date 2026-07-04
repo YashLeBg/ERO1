@@ -4,10 +4,10 @@ Optimisation des trajets de déneigeuses sur le réseau routier de Montréal.
 
 ## Auteurs
 
-- louis-maximilien.chappuit
-- jessim.ziani
-- anli-yachourti.mohamed-said-youssouf
-- colin.gomez
+- [Anli-Yach Mohamed](https://github.com/YashLeBg)
+- [Louis-Maximilien Chappuit](https://github.com/louischap31)
+- [Jessim Ziani](https://github.com/jessim-ziani)
+- [Colin Gomez](https://github.com/Aznred)
 
 ## Installation
 
